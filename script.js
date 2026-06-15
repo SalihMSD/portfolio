@@ -48,6 +48,16 @@ window.addEventListener("scroll", () => {
 
 });
 
+const menuToggle = document.getElementById("menu-toggle");
+const mobileNav = document.getElementById("nav-links");
+
+if(menuToggle && mobileNav){
+
+    menuToggle.addEventListener("click", () => {
+        mobileNav.classList.toggle("active");
+    });
+
+}
 
 // SCROLL REVEAL ANIMATION
 

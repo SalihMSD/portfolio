@@ -835,3 +835,192 @@ footer span{
     transform:scale(1.65);
     transition:0.4s;
 }
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 768px){
+
+    /* NAVBAR */
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 6%;
+    position:relative;
+}
+
+.menu-toggle{
+    display:block;
+    font-size:28px;
+    color:#d4af37;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.menu-toggle:hover{
+    transform:scale(1.1);
+}
+
+/* DROPDOWN MENU */
+
+.nav-links{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    top:75px;
+    right:15px;
+    width:220px;
+    background:#151515;
+    border:1px solid rgba(212,175,55,0.25);
+    border-radius:18px;
+    padding:12px 0;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    z-index:1000;
+}
+
+.nav-links.active{
+    display:flex;
+}
+
+.nav-links li{
+    width:100%;
+    list-style:none;
+    margin:0;
+}
+
+.nav-links li a{
+    display:block;
+    padding:12px 22px;
+    color:#f5f5f5;
+    text-decoration:none;
+    transition:0.3s;
+    font-size:15px;
+}
+
+.nav-links li a:hover{
+    color:#d4af37;
+    background:rgba(212,175,55,0.08);
+}
+
+    /* HERO SECTION */
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:120px 5% 60px;
+        gap:40px;
+    }
+
+    .hero-text h1{
+        font-size:38px;
+    }
+
+    .hero-text h2{
+        font-size:22px;
+    }
+
+    .hero-text p{
+        font-size:15px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+
+    /* PROFILE IMAGE */
+
+    .profile-circle{
+        width:250px;
+        height:250px;
+    }
+
+    /* SECTION TITLES */
+
+    .section-title{
+        font-size:32px;
+    }
+
+    /* EDUCATION */
+
+    .education-container{
+        grid-template-columns:1fr;
+    }
+
+    /* PROJECTS */
+
+    .projects-container{
+        grid-template-columns:1fr;
+    }
+
+    .project-image{
+        height:200px;
+    }
+
+    /* CERTIFICATIONS */
+
+    .certification-container{
+        grid-template-columns:1fr;
+    }
+
+    /* ACHIEVEMENTS */
+
+    .achievement-container{
+        grid-template-columns:1fr;
+    }
+
+    /* EXPERIENCE */
+
+    .experience-card{
+        padding:25px;
+    }
+
+    .experience-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .company-logo{
+        width:65px;
+        height:65px;
+    }
+
+    .experience-title h3{
+        font-size:24px;
+    }
+
+    /* STATS */
+
+    .stats-container{
+        grid-template-columns:1fr;
+    }
+
+    /* CONTACT */
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact-card{
+        width:100%;
+    }
+
+    /* FOOTER */
+
+    footer{
+        padding:40px 5%;
+    }
+
+    footer h2{
+        font-size:28px;
+    }
+
+}
